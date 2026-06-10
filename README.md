@@ -17,3 +17,11 @@ UI test automation project for [saucedemo.com](https://www.saucedemo.com) — bu
 
 1. Clone the repository
 2. Create and activate virtual environment:
+python3 -m venv venv
+source venv/bin/activate
+3. Install dependencies:
+pip install pytest pytest-playwright
+playwright install
+4. Run tests:
+pytest -v
+
