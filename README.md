@@ -7,6 +7,8 @@ UI test automation project for [saucedemo.com](https://www.saucedemo.com) — bu
 - Python 3.13
 - Playwright
 - pytest
+- Page Object Model (POM)
+
 
 ## What is tested
 
